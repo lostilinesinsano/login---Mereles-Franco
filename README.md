@@ -32,3 +32,6 @@ Agregá aquí una captura de tu login cuando lo tengas abierto en el navegador.
 - Integrante 3
 
 Proyecto realizado para Programación - 4° año.
+## Funcionamiento
+El login permite ingresar como administrador o usuario.
+Si los datos son incorrectos, muestra un mensaje de error.
