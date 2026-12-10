@@ -26,3 +26,9 @@ Después, reemplazá este texto por el enlace de tu página:
 
 ## Captura de pantalla
 Agregá aquí una captura de tu login cuando lo tengas abierto en el navegador.
+## Integrantes
+- Franco Mereles
+- Integrante 2
+- Integrante 3
+
+Proyecto realizado para Programación - 4° año.
